@@ -39,7 +39,7 @@
     "bits-ui": "^0.21.0",
     "clsx": "^2.1.0",
     "graphql": "^16.0.0",
-    "html-minifier": "^4.0.0",
+    "html-minifier": "^5.0.1",
     "nanoid": "^5.0.4",
     "nprogress": "^0.2.0",
     "pagefind": "^1.0.4",
